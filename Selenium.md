@@ -1,5 +1,5 @@
 Questions:
-Implicit-Explicit-Fluent
-way to refresh page:  driver.navigate().refresh()
+* Implicit-Explicit-Fluent
+* way to refresh page:  driver.navigate().refresh()
 
 
