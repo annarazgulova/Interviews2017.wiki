@@ -1,4 +1,3 @@
-Questions:
 * Implicit-Explicit-Fluent
 * Refresh page:  
 driver.navigate().refresh()
