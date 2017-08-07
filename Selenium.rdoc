@@ -1,0 +1,18 @@
+* Implicit-Explicit-Fluent
+ 
+    Wait wait = new FluentWait(driver) 
+    .withTimeout(30, SECONDS) 
+    .pollingEvery(5, SECONDS) 
+    .ignoring(NoSuchElementException.class);
+ 
+    WebElement foo = wait.until(new Function() { 
+    public WebElement apply(WebDriver driver) { 
+    return driver.findElement(By.id("foo")); 
+    } 
+   });
+* Refresh page:  
+   driver.navigate().refresh()
+* WebDriver hub:
+   String Node = "http://192.168.1.164:4444/wd/hub";
+   DesiredCapabilities cap = DesiredCapabilities.firefox();
+   driver = new RemoteWebDriver(new URL(Node), cap);
