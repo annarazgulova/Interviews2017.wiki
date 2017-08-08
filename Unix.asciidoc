@@ -12,4 +12,6 @@
 
 `locate *.log` //locate logs file
 
-`ls -R | grep .xml` //find xml file in current directory and all subdirectories 
+`ls -R | grep .xml` //find xml file in current directory and all subdirectories
+
+`apt-get , yam ` //install new packages 
