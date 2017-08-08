@@ -1,7 +1,15 @@
 `sort file | uniq` //find uniq line in file
 
-`sort -u filename` // delete duplicated lines
+`sort -u filename` //delete duplicated lines
 
-`cat newfile | tr " " "\n" | sort | uniq -c` // find uniq words
+`cat newfile | tr " " "\n" | sort | uniq -c` //find uniq words
 
 `rm -r `find -name '.svn'` //delete .svn files 
+
+`tail -n 1000 -f  myfile.txt` //last 1000 lines
+
+`ps -ef | grep java` //find java processes
+
+`locate *.log` //locate logs file
+
+`ls -R | grep .xml` //find xml file in current directory and all subdirectories 
