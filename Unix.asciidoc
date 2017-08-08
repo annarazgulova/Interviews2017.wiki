@@ -19,3 +19,5 @@
 `find . -name "*.log" | grep -i "error"`//find errors in log file in current folder
 
 `find -d | grep 'idea' | wc` //count subfolders with 'idea' in name
+
+`grep -c hello testfile` //count 'hello' in textfile 
