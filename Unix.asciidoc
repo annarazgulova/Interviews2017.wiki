@@ -25,3 +25,5 @@
 `vmstat, top, df -h` //check memory
 
 `sudo systemctl stop application.service` //stop application service 
+
+`sysctl.conf` //set up kernel.shmmax memory
